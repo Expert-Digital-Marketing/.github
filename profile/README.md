@@ -44,13 +44,13 @@ Most of our work is client code and stays private, so the repository list here i
 
 ## Get In Touch
 
-Expert Digital Marketing Ltd
-14/2E Docklands Business Centre
-10-16 Tiller Road
-London E14 8PX
-United Kingdom
+Expert Digital Marketing Ltd  
+14/2E Docklands Business Centre  
+10-16 Tiller Road  
+London E14 8PX  
+United Kingdom  
 
-+44 208 050 0701
++44 208 050 0701  
 [edm-uk.com](https://edm-uk.com) · team@edm-uk.com
 
 Registered in England and Wales. Company No. 12325320. VAT GB460577382.
